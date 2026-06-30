@@ -1,0 +1,70 @@
+name: Feature Request
+description: Suggest a new feature or improvement for the Procurement Platform
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! Please describe what you'd like to see.
+
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Repository
+      description: Which repository does this feature belong to?
+      options:
+        - procurement-platform-app
+        - procurement-platform-infra
+        - procurement-platform-gitops
+        - All / Cross-cutting
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the system does this feature affect?
+      options:
+        - Frontend (React UI/UX)
+        - identity-service (Auth / HR)
+        - procurement-service (Vendors / PRs / POs / Contracts)
+        - finance-service (Invoices / Payments)
+        - document-service (Documents / Audit)
+        - ai-service (Copilot / RAG / Intelligence)
+        - Infrastructure (Terraform / AWS)
+        - GitOps (Helm / ArgoCD)
+        - CI/CD Pipeline
+        - Monitoring / Observability
+        - Security
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve? Why is it needed?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe what you would like to see implemented. Be as specific as possible.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative approaches? Why is your proposed solution better?
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Any other context, screenshots, or references that would help.
